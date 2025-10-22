@@ -357,47 +357,30 @@ body {
 .hero-image {
     position: relative;
     height: 400px;
-}
-
-.floating-card {
-    position: absolute;
-    background: var(--bg-tertiary);
-    padding: 1.25rem 1.75rem;
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-xl);
     display: flex;
     align-items: center;
-    gap: 1rem;
-    border: 1px solid rgba(255, 255, 255, 0.05);
-    animation: float 3s ease-in-out infinite;
+    justify-content: center;
 }
 
-.floating-card i {
-    font-size: 2rem;
-    color: var(--accent-secondary);
+/* Network Canvas Visualization */
+.network-canvas {
+    width: 100%;
+    height: 100%;
+    border-radius: var(--radius-lg);
+    background: rgba(10, 14, 26, 0.5);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(59, 130, 246, 0.1);
+    box-shadow:
+        0 0 30px rgba(37, 99, 235, 0.1),
+        inset 0 0 50px rgba(10, 14, 26, 0.5);
+    transition: all 0.3s ease;
 }
 
-.card-1 {
-    top: 10%;
-    left: 10%;
-    animation-delay: 0s;
-}
-
-.card-2 {
-    top: 50%;
-    right: 10%;
-    animation-delay: 1s;
-}
-
-.card-3 {
-    bottom: 10%;
-    left: 20%;
-    animation-delay: 2s;
-}
-
-@keyframes float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-15px); }
+.network-canvas:hover {
+    border-color: rgba(59, 130, 246, 0.2);
+    box-shadow:
+        0 0 40px rgba(37, 99, 235, 0.15),
+        inset 0 0 50px rgba(10, 14, 26, 0.5);
 }
 
 .scroll-indicator {

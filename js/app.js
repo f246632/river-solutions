@@ -445,6 +445,213 @@ function initBackToTop() {
 }
 
 // ========================================
+// NETWORK VISUALIZATION
+// ========================================
+class NetworkVisualization {
+    constructor(canvasId) {
+        this.canvas = document.getElementById(canvasId);
+        if (!this.canvas) return;
+
+        this.ctx = this.canvas.getContext('2d');
+        this.nodes = [];
+        this.connections = [];
+        this.mouse = { x: 0, y: 0 };
+        this.animationId = null;
+
+        this.config = {
+            nodeCount: 50,
+            nodeRadius: 3,
+            maxConnectionDistance: 150,
+            nodeSpeed: 0.3,
+            colors: {
+                node: '#3b82f6',
+                nodeGlow: 'rgba(59, 130, 246, 0.5)',
+                connection: 'rgba(37, 99, 235, 0.3)',
+                connectionActive: 'rgba(37, 99, 235, 0.6)',
+                highlight: '#2563eb'
+            }
+        };
+
+        this.init();
+    }
+
+    init() {
+        this.resize();
+        this.createNodes();
+        this.setupEventListeners();
+        this.animate();
+    }
+
+    resize() {
+        const container = this.canvas.parentElement;
+        this.canvas.width = container.offsetWidth;
+        this.canvas.height = container.offsetHeight;
+    }
+
+    createNodes() {
+        this.nodes = [];
+        for (let i = 0; i < this.config.nodeCount; i++) {
+            this.nodes.push({
+                x: Math.random() * this.canvas.width,
+                y: Math.random() * this.canvas.height,
+                vx: (Math.random() - 0.5) * this.config.nodeSpeed,
+                vy: (Math.random() - 0.5) * this.config.nodeSpeed,
+                radius: this.config.nodeRadius + Math.random() * 2
+            });
+        }
+    }
+
+    setupEventListeners() {
+        window.addEventListener('resize', () => {
+            this.resize();
+        });
+
+        this.canvas.addEventListener('mousemove', (e) => {
+            const rect = this.canvas.getBoundingClientRect();
+            this.mouse.x = e.clientX - rect.left;
+            this.mouse.y = e.clientY - rect.top;
+        });
+
+        this.canvas.addEventListener('mouseleave', () => {
+            this.mouse.x = -1000;
+            this.mouse.y = -1000;
+        });
+    }
+
+    updateNodes() {
+        this.nodes.forEach(node => {
+            // Update position
+            node.x += node.vx;
+            node.y += node.vy;
+
+            // Bounce off edges
+            if (node.x < 0 || node.x > this.canvas.width) {
+                node.vx *= -1;
+                node.x = Math.max(0, Math.min(this.canvas.width, node.x));
+            }
+            if (node.y < 0 || node.y > this.canvas.height) {
+                node.vy *= -1;
+                node.y = Math.max(0, Math.min(this.canvas.height, node.y));
+            }
+
+            // Mouse interaction - subtle attraction
+            const dx = this.mouse.x - node.x;
+            const dy = this.mouse.y - node.y;
+            const distance = Math.sqrt(dx * dx + dy * dy);
+
+            if (distance < 100) {
+                const force = (100 - distance) / 100 * 0.5;
+                node.vx += (dx / distance) * force * 0.01;
+                node.vy += (dy / distance) * force * 0.01;
+            }
+
+            // Limit velocity
+            const speed = Math.sqrt(node.vx * node.vx + node.vy * node.vy);
+            if (speed > this.config.nodeSpeed * 2) {
+                node.vx = (node.vx / speed) * this.config.nodeSpeed * 2;
+                node.vy = (node.vy / speed) * this.config.nodeSpeed * 2;
+            }
+        });
+    }
+
+    drawConnections() {
+        this.nodes.forEach((nodeA, i) => {
+            this.nodes.slice(i + 1).forEach(nodeB => {
+                const dx = nodeB.x - nodeA.x;
+                const dy = nodeB.y - nodeA.y;
+                const distance = Math.sqrt(dx * dx + dy * dy);
+
+                if (distance < this.config.maxConnectionDistance) {
+                    const opacity = 1 - (distance / this.config.maxConnectionDistance);
+
+                    // Check if near mouse
+                    const distToMouseA = Math.sqrt(
+                        Math.pow(this.mouse.x - nodeA.x, 2) +
+                        Math.pow(this.mouse.y - nodeA.y, 2)
+                    );
+                    const distToMouseB = Math.sqrt(
+                        Math.pow(this.mouse.x - nodeB.x, 2) +
+                        Math.pow(this.mouse.y - nodeB.y, 2)
+                    );
+
+                    const isNearMouse = distToMouseA < 80 || distToMouseB < 80;
+
+                    this.ctx.beginPath();
+                    this.ctx.moveTo(nodeA.x, nodeA.y);
+                    this.ctx.lineTo(nodeB.x, nodeB.y);
+                    this.ctx.strokeStyle = isNearMouse
+                        ? `rgba(37, 99, 235, ${opacity * 0.8})`
+                        : `rgba(37, 99, 235, ${opacity * 0.3})`;
+                    this.ctx.lineWidth = isNearMouse ? 1.5 : 0.5;
+                    this.ctx.stroke();
+                }
+            });
+        });
+    }
+
+    drawNodes() {
+        this.nodes.forEach(node => {
+            const dx = this.mouse.x - node.x;
+            const dy = this.mouse.y - node.y;
+            const distance = Math.sqrt(dx * dx + dy * dy);
+            const isNearMouse = distance < 80;
+
+            // Draw glow for nodes near mouse
+            if (isNearMouse) {
+                const gradient = this.ctx.createRadialGradient(
+                    node.x, node.y, 0,
+                    node.x, node.y, node.radius * 4
+                );
+                gradient.addColorStop(0, this.config.colors.nodeGlow);
+                gradient.addColorStop(1, 'transparent');
+
+                this.ctx.beginPath();
+                this.ctx.arc(node.x, node.y, node.radius * 4, 0, Math.PI * 2);
+                this.ctx.fillStyle = gradient;
+                this.ctx.fill();
+            }
+
+            // Draw node
+            this.ctx.beginPath();
+            this.ctx.arc(node.x, node.y, node.radius, 0, Math.PI * 2);
+            this.ctx.fillStyle = isNearMouse
+                ? this.config.colors.highlight
+                : this.config.colors.node;
+            this.ctx.fill();
+
+            // Add subtle glow to all nodes
+            if (!isNearMouse) {
+                this.ctx.shadowBlur = 10;
+                this.ctx.shadowColor = this.config.colors.nodeGlow;
+                this.ctx.fill();
+                this.ctx.shadowBlur = 0;
+            }
+        });
+    }
+
+    animate() {
+        // Clear canvas with fade effect for trails
+        this.ctx.fillStyle = 'rgba(10, 14, 26, 0.1)';
+        this.ctx.fillRect(0, 0, this.canvas.width, this.canvas.height);
+
+        this.updateNodes();
+        this.drawConnections();
+        this.drawNodes();
+
+        this.animationId = requestAnimationFrame(() => this.animate());
+    }
+
+    destroy() {
+        if (this.animationId) {
+            cancelAnimationFrame(this.animationId);
+        }
+    }
+}
+
+// Initialize network visualization
+let networkViz = null;
+
+// ========================================
 // INITIALIZE ALL FUNCTIONALITY
 // ========================================
 document.addEventListener('DOMContentLoaded', () => {
@@ -457,6 +664,9 @@ document.addEventListener('DOMContentLoaded', () => {
     initCounters();
     initContactForm();
     initBackToTop();
+
+    // Initialize network visualization
+    networkViz = new NetworkVisualization('networkCanvas');
 
     // Load projects from API
     loadProjects();
