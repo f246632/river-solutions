@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="River Solutions d.o.o. - Profesionalna automatizacija, tehnička zaštita i IT mreže">
+    <meta name="keywords" content="Loxone, automatizacija, CCTV, alarmi, IT mreže, pametna kuća">
+    <title>River Solutions d.o.o. | Automatizacija • Tehnička Zaštita • IT Mreže</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-water"></i>
+                <span>River Solutions</span>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link" data-translate="nav_home">Početna</a></li>
+                <li><a href="#services" class="nav-link" data-translate="nav_services">Usluge</a></li>
+                <li><a href="#projects" class="nav-link" data-translate="nav_projects">Projekti</a></li>
+                <li><a href="#about" class="nav-link" data-translate="nav_about">O nama</a></li>
+                <li><a href="#contact" class="nav-link" data-translate="nav_contact">Kontakt</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="tel:+385955000711" class="nav-phone">
+                    <i class="fas fa-phone"></i>
+                    <span>+385 95 500 0711</span>
+                </a>
+
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="hr" title="Hrvatski">
+                        <span class="flag">🇭🇷</span>
+                    </button>
+                    <button class="lang-btn" data-lang="en" title="English">
+                        <span class="flag">🇬🇧</span>
+                    </button>
+                    <button class="lang-btn" data-lang="it" title="Italiano">
+                        <span class="flag">🇮🇹</span>
+                    </button>
+                </div>
+
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="geometric-pattern"></div>
+        </div>
+
+        <div class="container hero-content">
+            <div class="hero-text animate-fade-in">
+                <h1 class="hero-title">
+                    <span class="title-accent" data-translate="hero_smart">Pametna</span>
+                    <span data-translate="hero_solutions">Rješenja</span>
+                    <br>
+                    <span data-translate="hero_future">Za Budućnost</span>
+                </h1>
+                <p class="hero-subtitle" data-translate="hero_subtitle">
+                    Vodimo vaš dom i posao u novu eru tehnologije s automatizacijom, sigurnosti i IT rješenjima
+                </p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">
+                        <span data-translate="hero_cta_services">Naše Usluge</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span data-translate="hero_cta_contact">Kontaktirajte nas</span>
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image animate-slide-in">
+                <div class="floating-card card-1">
+                    <i class="fas fa-home"></i>
+                    <span data-translate="float_automation">Automatizacija</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-shield-alt"></i>
+                    <span data-translate="float_security">Sigurnost</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-network-wired"></i>
+                    <span data-translate="float_network">IT Mreže</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p data-translate="scroll_down">Skrolajte dolje</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-translate="section_label_services">Naše usluge</span>
+                <h2 class="section-title" data-translate="services_title">Što Nudimo</h2>
+                <p class="section-subtitle" data-translate="services_subtitle">
+                    Sveobuhvatna rješenja za automatizaciju, sigurnost i IT infrastrukturu
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1: Automatizacija -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon icon-automation">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 data-translate="service1_title">Automatizacija</h3>
+                    <p class="service-tagline" data-translate="service1_tagline">Loxone Smart Home • Industrijska Automatizacija</p>
+                    <ul class="service-features">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="service1_feat1">Loxone pametne kuće i zgrade</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="service1_feat2">Industrijska automatizacija (PLC, SCADA)</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="service1_feat3">Energetska učinkovitost i monitoring</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="service1_feat4">Automatizacija rasvjete i klimatizacije</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="service1_feat5">Pametni grijači i hlađenje</span>
+                        </li>
+                    </ul>
+                    <a href="automatizacija.html" class="btn-link" data-translate="learn_more">
+                        Saznajte više <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 2: Tehnička Zaštita -->
+                <div class="service-card animate-on-scroll featured">
+                    <div class="featured-badge" data-translate="popular">Popularno</div>
+                    <div class="service-icon icon-security">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <h3 data-translate="service2_title">Tehnička Zaštita</h3>
+                    <p class="service-tagline" data-translate="service2_tagline">CCTV • Alarmi • Kontrola Pristupa</p>
+                    <ul class="service-features">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="service2_feat1">IP CCTV sustavi visokih rezolucija</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="service2_feat2">Protuprovalni i protupožarni alarmi</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="service2_feat3">Kontrola pristupa (kartice, biometrija)</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="service2_feat4">Video analitika i AI detekcija</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="service2_feat5">Detekcija požara i dima</span>
+                        </li>
+                    </ul>
+                    <a href="zastita.html" class="btn-link" data-translate="learn_more">
+                        Saznajte više <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 3: IT Mreže -->
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon icon-network">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3 data-translate="service3_title">IT Mreže</h3>
+                    <p class="service-tagline" data-translate="service3_tagline">Strukturirano Kabliranje • Mrežna Sigurnost</p>
+                    <ul class="service-features">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="service3_feat1">Dizajn i implementacija LAN/WLAN mreža</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="service3_feat2">Strukturirano kabliranje (Cat6A, fiber)</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="service3_feat3">Mrežna sigurnost i firewalls</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="service3_feat4">Fluke testiranje i certificiranje</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="service3_feat5">VPN i remote access rješenja</span>
+                        </li>
+                    </ul>
+                    <a href="mreze.html" class="btn-link" data-translate="learn_more">
+                        Saznajte više <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-number" data-number="500">0</div>
+                    <div class="stat-label" data-translate="stat_projects">Projekata</div>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-number" data-number="15">0</div>
+                    <div class="stat-label" data-translate="stat_years">Godina Iskustva</div>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-number" data-number="100">0</div>
+                    <div class="stat-label" data-translate="stat_satisfaction">% Zadovoljstvo</div>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-number" data-number="24">0</div>
+                    <div class="stat-label" data-translate="stat_support">/ 7 Podrška</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-translate="section_label_projects">Portfolio</span>
+                <h2 class="section-title" data-translate="projects_title">Naši Projekti</h2>
+                <p class="section-subtitle" data-translate="projects_subtitle">
+                    Pogledajte neke od naših najnovijih realizacija
+                </p>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid">
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <p data-translate="loading">Učitavanje...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text animate-on-scroll">
+                    <span class="section-label" data-translate="section_label_about">O nama</span>
+                    <h2 class="section-title" data-translate="about_title">Vaš Pouzdani Partner</h2>
+                    <p data-translate="about_p1">
+                        River Solutions d.o.o. je vodeća hrvatska tvrtka specijalizirana za pametna rješenja u automatizaciji, tehničkoj zaštiti i IT infrastrukturi.
+                    </p>
+                    <p data-translate="about_p2">
+                        S više od 15 godina iskustva, nudimo kompletna rješenja od projektiranja, instalacije do održavanja. Naš tim certificiranih stručnjaka osigurava najviše standarde kvalitete i stručnosti.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-certificate"></i>
+                            <div>
+                                <h4 data-translate="about_cert_title">Certificirani Stručnjaci</h4>
+                                <p data-translate="about_cert_desc">Loxone, Fluke, mrežne certifikacije</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-handshake"></i>
+                            <div>
+                                <h4 data-translate="about_warranty_title">Garancija Kvalitete</h4>
+                                <p data-translate="about_warranty_desc">Dugoročna podrška i održavanje</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-image animate-on-scroll">
+                    <div class="image-placeholder">
+                        <i class="fas fa-building"></i>
+                        <p data-translate="company_image">River Solutions</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-translate="section_label_contact">Kontakt</span>
+                <h2 class="section-title" data-translate="contact_title">Stupite u Kontakt</h2>
+                <p class="section-subtitle" data-translate="contact_subtitle">
+                    Pošaljite nam upit ili nas kontaktirajte direktno
+                </p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info animate-on-scroll">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4 data-translate="contact_address">Adresa</h4>
+                            <p>Veberova 163<br>51222 Bakar, Hrvatska</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4 data-translate="contact_phone">Telefon</h4>
+                            <p><a href="tel:+385955000711">+385 95 500 0711</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4 data-translate="contact_email">Email</h4>
+                            <p><a href="mailto:info@river-solutions.hr">info@river-solutions.hr</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4 data-translate="contact_hours">Radno Vrijeme</h4>
+                            <p data-translate="contact_hours_value">Pon - Pet: 08:00 - 17:00</p>
+                        </div>
+                    </div>
+
+                    <div class="company-details">
+                        <h4 data-translate="company_details">Podaci o Tvrtki</h4>
+                        <p><strong>OIB:</strong> 77495043579</p>
+                        <p><strong>MB:</strong> 040416184</p>
+                        <p><strong>IBAN:</strong> HR3923900011101129880</p>
+                        <p><strong>VAT:</strong> HR77495043579</p>
+                    </div>
+                </div>
+
+                <form class="contact-form animate-on-scroll" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" data-translate="form_name">Ime i Prezime</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" data-translate="form_email">Email Adresa</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone" data-translate="form_phone">Telefon</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service" data-translate="form_service">Usluga</label>
+                        <select id="service" name="service">
+                            <option value="" data-translate="form_service_select">Odaberite uslugu</option>
+                            <option value="automatizacija" data-translate="form_service_auto">Automatizacija</option>
+                            <option value="security" data-translate="form_service_sec">Tehnička Zaštita</option>
+                            <option value="network" data-translate="form_service_net">IT Mreže</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="message" data-translate="form_message">Poruka</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        <span data-translate="form_submit">Pošalji Upit</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+
+                    <div class="form-status" id="formStatus"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i class="fas fa-water"></i>
+                        <span>River Solutions</span>
+                    </div>
+                    <p data-translate="footer_desc">
+                        Vaš pouzdani partner za pametna rješenja u automatizaciji, sigurnosti i IT infrastrukturi.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4 data-translate="footer_services">Usluge</h4>
+                    <ul>
+                        <li><a href="automatizacija.html" data-translate="service1_title">Automatizacija</a></li>
+                        <li><a href="zastita.html" data-translate="service2_title">Tehnička Zaštita</a></li>
+                        <li><a href="mreze.html" data-translate="service3_title">IT Mreže</a></li>
+                        <li><a href="#projects" data-translate="nav_projects">Projekti</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 data-translate="footer_company">Tvrtka</h4>
+                    <ul>
+                        <li><a href="#about" data-translate="nav_about">O nama</a></li>
+                        <li><a href="#contact" data-translate="nav_contact">Kontakt</a></li>
+                        <li><a href="#" data-translate="footer_privacy">Privatnost</a></li>
+                        <li><a href="#" data-translate="footer_terms">Uvjeti</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 data-translate="footer_contact">Kontakt</h4>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> Veberova 163, 51222 Bakar</li>
+                        <li><i class="fas fa-envelope"></i> info@river-solutions.hr</li>
+                        <li><i class="fas fa-phone"></i> +385 95 500 0711</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 River Solutions d.o.o. <span data-translate="footer_rights">Sva prava pridržana.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<svg width="1920" height="800" viewBox="0 0 1920 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0EA5E9;stop-opacity:0.05" />
+      <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:0.1" />
+    </linearGradient>
+    <linearGradient id="bg2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#14B8A6;stop-opacity:0.05" />
+      <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:0.08" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#0EA5E9;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#0EA5E9;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Base Background -->
+  <rect width="1920" height="800" fill="#FFFFFF"/>
+
+  <!-- Flowing Waves -->
+  <path d="M0 200 Q 480 150, 960 200 T 1920 200 L1920 800 L0 800 Z" fill="url(#bg1)"/>
+  <path d="M0 350 Q 480 300, 960 350 T 1920 350 L1920 800 L0 800 Z" fill="url(#bg2)"/>
+
+  <!-- Glow Effects -->
+  <circle cx="400" cy="200" r="300" fill="url(#glow)"/>
+  <circle cx="1520" cy="400" r="400" fill="url(#glow)"/>
+
+  <!-- Grid Pattern -->
+  <g opacity="0.03">
+    <path d="M0 0 L1920 0 M0 100 L1920 100 M0 200 L1920 200 M0 300 L1920 300 M0 400 L1920 400 M0 500 L1920 500 M0 600 L1920 600 M0 700 L1920 700 M0 800 L1920 800"
+          stroke="#0EA5E9" stroke-width="1"/>
+    <path d="M0 0 L0 800 M200 0 L200 800 M400 0 L400 800 M600 0 L600 800 M800 0 L800 800 M1000 0 L1000 800 M1200 0 L1200 800 M1400 0 L1400 800 M1600 0 L1600 800 M1800 0 L1800 800 M1920 0 L1920 800"
+          stroke="#06B6D4" stroke-width="1"/>
+  </g>
+
+  <!-- Floating Geometric Shapes -->
+  <g opacity="0.06">
+    <!-- Circles -->
+    <circle cx="300" cy="150" r="80" stroke="#0EA5E9" stroke-width="2" fill="none"/>
+    <circle cx="1600" cy="600" r="120" stroke="#06B6D4" stroke-width="2" fill="none"/>
+
+    <!-- Hexagons -->
+    <path d="M1400 200 L1450 175 L1500 200 L1500 250 L1450 275 L1400 250 Z"
+          stroke="#14B8A6" stroke-width="2" fill="none"/>
+
+    <!-- Triangles -->
+    <path d="M800 500 L850 450 L900 500 Z"
+          stroke="#0EA5E9" stroke-width="2" fill="none"/>
+
+    <!-- Rectangles -->
+    <rect x="200" y="500" width="100" height="80" rx="4"
+          stroke="#06B6D4" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Abstract Wave Lines -->
+  <g opacity="0.08">
+    <path d="M0 100 Q 240 80, 480 100 T 960 100 T 1440 100 T 1920 100"
+          stroke="#0EA5E9" stroke-width="1.5" fill="none"/>
+    <path d="M0 250 Q 300 220, 600 250 T 1200 250 T 1920 250"
+          stroke="#06B6D4" stroke-width="1.5" fill="none"/>
+    <path d="M0 450 Q 320 420, 640 450 T 1280 450 T 1920 450"
+          stroke="#14B8A6" stroke-width="1.5" fill="none"/>
+  </g>
+
+  <!-- Dots Pattern -->
+  <g opacity="0.05">
+    <circle cx="150" cy="300" r="3" fill="#0EA5E9"/>
+    <circle cx="450" cy="400" r="3" fill="#06B6D4"/>
+    <circle cx="750" cy="250" r="3" fill="#14B8A6"/>
+    <circle cx="1050" cy="500" r="3" fill="#0EA5E9"/>
+    <circle cx="1350" cy="350" r="3" fill="#06B6D4"/>
+    <circle cx="1650" cy="450" r="3" fill="#14B8A6"/>
+
+    <circle cx="250" cy="600" r="2" fill="#0EA5E9"/>
+    <circle cx="550" cy="200" r="2" fill="#06B6D4"/>
+    <circle cx="850" cy="650" r="2" fill="#14B8A6"/>
+    <circle cx="1150" cy="150" r="2" fill="#0EA5E9"/>
+    <circle cx="1450" cy="550" r="2" fill="#06B6D4"/>
+    <circle cx="1750" cy="300" r="2" fill="#14B8A6"/>
+  </g>
+</svg>

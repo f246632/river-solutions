@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="River Solutions - Tehnička zaštita: CCTV sustavi, protuprovalni alarmi, kontrola pristupa i vatrodojava">
+    <meta name="keywords" content="CCTV, videonadzor, alarmi, kontrola pristupa, vatrodojava, tehnička zaštita">
+    <title data-translate="security_page_title">Tehnička Zaštita | River Solutions d.o.o.</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-water"></i>
+                <span>River Solutions</span>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link" data-translate="nav_home">Početna</a></li>
+                <li><a href="index.html#services" class="nav-link" data-translate="nav_services">Usluge</a></li>
+                <li><a href="index.html#projects" class="nav-link" data-translate="nav_projects">Projekti</a></li>
+                <li><a href="index.html#about" class="nav-link" data-translate="nav_about">O nama</a></li>
+                <li><a href="index.html#contact" class="nav-link" data-translate="nav_contact">Kontakt</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="hr" title="Hrvatski">
+                        <span class="flag">🇭🇷</span>
+                    </button>
+                    <button class="lang-btn" data-lang="en" title="English">
+                        <span class="flag">🇬🇧</span>
+                    </button>
+                    <button class="lang-btn" data-lang="it" title="Italiano">
+                        <span class="flag">🇮🇹</span>
+                    </button>
+                </div>
+
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero hero-secondary">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="geometric-pattern"></div>
+        </div>
+
+        <div class="container hero-content">
+            <div class="hero-text animate-fade-in">
+                <div class="breadcrumb">
+                    <a href="index.html" data-translate="nav_home">Početna</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <a href="index.html#services" data-translate="nav_services">Usluge</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span data-translate="security_title">Tehnička Zaštita</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-accent" data-translate="security_hero_technical">Tehnička</span>
+                    <span data-translate="security_hero_security">Zaštita</span>
+                </h1>
+                <p class="hero-subtitle" data-translate="security_hero_subtitle">
+                    River nudi cjelovita sigurnosna rješenja uključujući videonadzor, protuprovalne alarmne sustave, kontrolu pristupa i vatrodojavu
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <span data-translate="security_cta_quote">Zatražite Ponudu</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="tel:+385955000711" class="btn btn-secondary">
+                        <i class="fas fa-phone"></i>
+                        <span>+385 95 500 0711</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image animate-slide-in">
+                <div class="floating-card card-1">
+                    <i class="fas fa-video"></i>
+                    <span data-translate="security_card_cctv">CCTV</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-bell"></i>
+                    <span data-translate="security_card_alarms">Alarmi</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-door-open"></i>
+                    <span data-translate="security_card_access">Kontrola Pristupa</span>
+                </div>
+                <div class="floating-card card-4">
+                    <i class="fas fa-fire-extinguisher"></i>
+                    <span data-translate="security_card_fire">Vatrodojava</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 1: Videonadzor -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-detail-content">
+                <div class="service-detail-text animate-on-scroll">
+                    <div class="service-icon icon-security">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h2 data-translate="security_cctv_title">Videonadzor (CCTV sustavi)</h2>
+                    <p class="lead" data-translate="security_cctv_subtitle">
+                        Napredni IP kamerni sustavi s visokom rezolucijom i mogućnošću praćenja u realnom vremenu, 24 sata dnevno, 7 dana u tjednu.
+                    </p>
+
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <i class="fas fa-camera"></i>
+                            <div>
+                                <h4 data-translate="security_cctv_feat1_title">IP Kamere Visokih Rezolucija</h4>
+                                <p data-translate="security_cctv_feat1_desc">Ultra HD 4K kamere s izvanrednom kvalitetom slike u svim uvjetima osvjetljenja</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4 data-translate="security_cctv_feat2_title">24/7 Monitoring</h4>
+                                <p data-translate="security_cctv_feat2_desc">Kontinuirano praćenje i snimanje s mogućnošću udaljenog pristupa</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4 data-translate="security_cctv_feat3_title">Prevencija i Dokazni Materijal</h4>
+                                <p data-translate="security_cctv_feat3_desc">Odvraćanje od nezakonitih radnji i pružanje dokaza u slučaju incidenata</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-brain"></i>
+                            <div>
+                                <h4 data-translate="security_cctv_feat4_title">Video Analitika</h4>
+                                <p data-translate="security_cctv_feat4_desc">AI detekcija pokreta, prepoznavanje lica, brojanje osoba i analiza ponašanja</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-link"></i>
+                            <div>
+                                <h4 data-translate="security_cctv_feat5_title">Integracija</h4>
+                                <p data-translate="security_cctv_feat5_desc">Povezivanje s alarmnim sustavima za automatizirane odgovore na prijetnje</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-detail-image animate-on-scroll">
+                    <div class="image-placeholder">
+                        <i class="fas fa-video"></i>
+                        <p data-translate="security_cctv_image">CCTV Videonadzor</p>
+                    </div>
+                    <div class="image-stats">
+                        <div class="stat-badge">
+                            <i class="fas fa-hd-video"></i>
+                            <span data-translate="security_badge_4k">4K Ultra HD</span>
+                        </div>
+                        <div class="stat-badge">
+                            <i class="fas fa-moon"></i>
+                            <span data-translate="security_badge_night">Noćni vid</span>
+                        </div>
+                        <div class="stat-badge">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span data-translate="security_badge_mobile">Mobilni pristup</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Protuprovalni Alarmi -->
+    <section class="service-detail bg-alt">
+        <div class="container">
+            <div class="service-detail-content reverse">
+                <div class="service-detail-image animate-on-scroll">
+                    <div class="image-placeholder">
+                        <i class="fas fa-bell"></i>
+                        <p data-translate="security_alarm_image">Alarmni Sustavi</p>
+                    </div>
+                    <div class="image-stats">
+                        <div class="stat-badge">
+                            <i class="fas fa-signal"></i>
+                            <span data-translate="security_badge_gsm">GSM/LTE</span>
+                        </div>
+                        <div class="stat-badge">
+                            <i class="fas fa-bolt"></i>
+                            <span data-translate="security_badge_instant">Trenutna detekcija</span>
+                        </div>
+                        <div class="stat-badge">
+                            <i class="fas fa-mobile"></i>
+                            <span data-translate="security_badge_app">App kontrola</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-detail-text animate-on-scroll">
+                    <div class="service-icon icon-security">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h2 data-translate="security_alarm_title">Protuprovalni Alarmni Sustavi</h2>
+                    <p class="lead" data-translate="security_alarm_subtitle">
+                        Sveobuhvatna zaštita prostora s trenutnom detekcijom i brzim odgovorom na prijetnje.
+                    </p>
+
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <i class="fas fa-radar"></i>
+                            <div>
+                                <h4 data-translate="security_alarm_feat1_title">Napredni Detektori</h4>
+                                <p data-translate="security_alarm_feat1_desc">Senzori pokreta, magnetski kontakti, staklo-break detektori</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-microchip"></i>
+                            <div>
+                                <h4 data-translate="security_alarm_feat2_title">Centralne Jedinice</h4>
+                                <p data-translate="security_alarm_feat2_desc">Pametne centrale s procesorskom snagom za kompleksne scenarije</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-volume-up"></i>
+                            <div>
+                                <h4 data-translate="security_alarm_feat3_title">Sirene i Obavijesti</h4>
+                                <p data-translate="security_alarm_feat3_desc">Zvučne i vizualne alarme s trenutnim SMS/push notifikacijama</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-sim-card"></i>
+                            <div>
+                                <h4 data-translate="security_alarm_feat4_title">GSM/LTE Komunikacija</h4>
+                                <p data-translate="security_alarm_feat4_desc">Redundantna komunikacija putem mobilne mreže i interneta</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-bolt"></i>
+                            <div>
+                                <h4 data-translate="security_alarm_feat5_title">Trenutna Detekcija</h4>
+                                <p data-translate="security_alarm_feat5_desc">Detekcija neovlaštenog pristupa u milisekundama</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <div>
+                                <h4 data-translate="security_alarm_feat6_title">Mobilna Aplikacija</h4>
+                                <p data-translate="security_alarm_feat6_desc">Potpuna kontrola sustava putem pametnog telefona</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Kontrola Pristupa -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-detail-content">
+                <div class="service-detail-text animate-on-scroll">
+                    <div class="service-icon icon-security">
+                        <i class="fas fa-door-open"></i>
+                    </div>
+                    <h2 data-translate="security_access_title">Kontrola Pristupa</h2>
+                    <p class="lead" data-translate="security_access_subtitle">
+                        Elektronički sustavi kontrole pristupa s mogućnošću upravljanja putem kartica, biometrije ili mobilnih uređaja.
+                    </p>
+
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <i class="fas fa-id-card"></i>
+                            <div>
+                                <h4 data-translate="security_access_feat1_title">Elektronski Pristup</h4>
+                                <p data-translate="security_access_feat1_desc">RFID kartice, NFC oznake, biometrija (otisak prsta, prepoznavanje lica)</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-database"></i>
+                            <div>
+                                <h4 data-translate="security_access_feat2_title">Centralna Baza Podataka</h4>
+                                <p data-translate="security_access_feat2_desc">Evidencija svih ulaza i izlaza s vremenskim oznakama</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4 data-translate="security_access_feat3_title">Vremenska Ograničenja</h4>
+                                <p data-translate="security_access_feat3_desc">Definiranje dopuštenih vremena pristupa po korisnicima</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-layer-group"></i>
+                            <div>
+                                <h4 data-translate="security_access_feat4_title">Razine Pristupa</h4>
+                                <p data-translate="security_access_feat4_desc">Različite razine ovlaštenja za različite zone i korisnike</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-fire"></i>
+                            <div>
+                                <h4 data-translate="security_access_feat5_title">Integracija s Vatrodjavom</h4>
+                                <p data-translate="security_access_feat5_desc">Automatsko otključavanje vrata u slučaju požara</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-chart-line"></i>
+                            <div>
+                                <h4 data-translate="security_access_feat6_title">Izvještavanje</h4>
+                                <p data-translate="security_access_feat6_desc">Detaljni izvještaji o korištenju i pokušajima neovlaštenog pristupa</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-detail-image animate-on-scroll">
+                    <div class="image-placeholder">
+                        <i class="fas fa-door-open"></i>
+                        <p data-translate="security_access_image">Kontrola Pristupa</p>
+                    </div>
+                    <div class="image-stats">
+                        <div class="stat-badge">
+                            <i class="fas fa-fingerprint"></i>
+                            <span data-translate="security_badge_biometric">Biometrija</span>
+                        </div>
+                        <div class="stat-badge">
+                            <i class="fas fa-id-card"></i>
+                            <span data-translate="security_badge_rfid">RFID kartice</span>
+                        </div>
+                        <div class="stat-badge">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span data-translate="security_badge_nfc">NFC pristup</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Vatrodojava -->
+    <section class="service-detail bg-alt">
+        <div class="container">
+            <div class="service-detail-content reverse">
+                <div class="service-detail-image animate-on-scroll">
+                    <div class="image-placeholder">
+                        <i class="fas fa-fire-extinguisher"></i>
+                        <p data-translate="security_fire_image">Vatrodojavni Sustavi</p>
+                    </div>
+                    <div class="image-stats">
+                        <div class="stat-badge">
+                            <i class="fas fa-smoke"></i>
+                            <span data-translate="security_badge_smoke">Detekcija dima</span>
+                        </div>
+                        <div class="stat-badge">
+                            <i class="fas fa-temperature-high"></i>
+                            <span data-translate="security_badge_thermal">Termički senzori</span>
+                        </div>
+                        <div class="stat-badge">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <span data-translate="security_badge_auto">Automatski alarm</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-detail-text animate-on-scroll">
+                    <div class="service-icon icon-security">
+                        <i class="fas fa-fire-extinguisher"></i>
+                    </div>
+                    <h2 data-translate="security_fire_title">Vatrodojavni Sustavi (Dojava Požara)</h2>
+                    <p class="lead" data-translate="security_fire_subtitle">
+                        Rani sustavi detekcije požara za zaštitu života i imovine s automatskim alarmiranjem.
+                    </p>
+
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <i class="fas fa-smoke"></i>
+                            <div>
+                                <h4 data-translate="security_fire_feat1_title">Detektori Dima</h4>
+                                <p data-translate="security_fire_feat1_desc">Optički i ionizacijski detektori za ranu detekciju dima</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-temperature-high"></i>
+                            <div>
+                                <h4 data-translate="security_fire_feat2_title">Termički Detektori</h4>
+                                <p data-translate="security_fire_feat2_desc">Senzori topline za detekciju brzog porasta temperature</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-fire"></i>
+                            <div>
+                                <h4 data-translate="security_fire_feat3_title">Detektori Plamena</h4>
+                                <p data-translate="security_fire_feat3_desc">UV/IR senzori za trenutnu detekciju otvorenog plamena</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-bell"></i>
+                            <div>
+                                <h4 data-translate="security_fire_feat4_title">Automatska Dojava</h4>
+                                <p data-translate="security_fire_feat4_desc">Trenutno aktiviranje alarma i obavještavanje vatrogasne službe</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shower"></i>
+                            <div>
+                                <h4 data-translate="security_fire_feat5_title">Integracija sa Sprinklerima</h4>
+                                <p data-translate="security_fire_feat5_desc">Automatsko aktiviranje protupožarnih instalacija</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-battery-full"></i>
+                            <div>
+                                <h4 data-translate="security_fire_feat6_title">Redundantno Napajanje</h4>
+                                <p data-translate="security_fire_feat6_desc">Backup baterije za rad sustava i u slučaju nestanka struje</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Integracija -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="integration-header animate-on-scroll">
+                <div class="service-icon icon-security">
+                    <i class="fas fa-project-diagram"></i>
+                </div>
+                <h2 data-translate="security_integration_title">Integracija Sigurnosnih Sustava</h2>
+                <p class="lead" data-translate="security_integration_subtitle">
+                    Svi sigurnosni sustavi mogu biti povezani u jedinstven ekosustav za maksimalnu učinkovitost i automatizaciju.
+                </p>
+            </div>
+
+            <div class="integration-grid">
+                <div class="integration-card animate-on-scroll">
+                    <i class="fas fa-link"></i>
+                    <h3 data-translate="security_integration_card1_title">Jedinstveni Ekosustav</h3>
+                    <p data-translate="security_integration_card1_desc">Povezivanje CCTV, alarma, kontrole pristupa i vatrodojave u jedan sustav</p>
+                </div>
+
+                <div class="integration-card animate-on-scroll">
+                    <i class="fas fa-desktop"></i>
+                    <h3 data-translate="security_integration_card2_title">Centralna Platforma</h3>
+                    <p data-translate="security_integration_card2_desc">Jedinstveno sučelje za monitoring i upravljanje svim sustavima</p>
+                </div>
+
+                <div class="integration-card animate-on-scroll">
+                    <i class="fas fa-robot"></i>
+                    <h3 data-translate="security_integration_card3_title">Automatizirane Reakcije</h3>
+                    <p data-translate="security_integration_card3_desc">Automatski odgovori između sustava (npr. alarm aktivira snimanje)</p>
+                </div>
+
+                <div class="integration-card animate-on-scroll">
+                    <i class="fas fa-chart-line"></i>
+                    <h3 data-translate="security_integration_card4_title">Napredna Analitika</h3>
+                    <p data-translate="security_integration_card4_desc">Objedinjeni izvještaji i analiza podataka sa svih sustava</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Prednosti -->
+    <section class="benefits bg-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-translate="security_benefits_label">Prednosti</span>
+                <h2 class="section-title" data-translate="security_benefits_title">Prednosti Sustava Tehničke Zaštite</h2>
+                <p class="section-subtitle" data-translate="security_benefits_subtitle">
+                    Sveobuhvatna zaštita koja vam daje mir i sigurnost
+                </p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card animate-on-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 data-translate="security_benefit1_title">Maksimalna Sigurnost</h3>
+                    <p data-translate="security_benefit1_desc">Višeslojna zaštita od neovlaštenog pristupa i prijetnji</p>
+                </div>
+
+                <div class="benefit-card animate-on-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 data-translate="security_benefit2_title">24/7 Monitoring</h3>
+                    <p data-translate="security_benefit2_desc">Kontinuirano praćenje i trenutni odgovor na incidente</p>
+                </div>
+
+                <div class="benefit-card animate-on-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3 data-translate="security_benefit3_title">Dokumentacija</h3>
+                    <p data-translate="security_benefit3_desc">Kompletna evidencija svih događaja i pristupa</p>
+                </div>
+
+                <div class="benefit-card animate-on-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 data-translate="security_benefit4_title">Daljinski Pristup</h3>
+                    <p data-translate="security_benefit4_desc">Upravljanje i monitoring putem mobilne aplikacije</p>
+                </div>
+
+                <div class="benefit-card animate-on-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3 data-translate="security_benefit5_title">Smanjenje Troškova</h3>
+                    <p data-translate="security_benefit5_desc">Optimizacija zaštite i smanjenje potrebe za fizičkim osiguranjem</p>
+                </div>
+
+                <div class="benefit-card animate-on-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3 data-translate="security_benefit6_title">Pravna Usklađenost</h3>
+                    <p data-translate="security_benefit6_desc">Sukladnost s regulativama zaštite podataka i sigurnosti</p>
+                </div>
+
+                <div class="benefit-card animate-on-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-expand-arrows-alt"></i>
+                    </div>
+                    <h3 data-translate="security_benefit7_title">Skalabilnost</h3>
+                    <p data-translate="security_benefit7_desc">Jednostavno proširenje sustava prema potrebama</p>
+                </div>
+
+                <div class="benefit-card animate-on-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 data-translate="security_benefit8_title">AI Analitika</h3>
+                    <p data-translate="security_benefit8_desc">Inteligentna analiza ponašanja i automatska detekcija anomalija</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Primjeri Primjene -->
+    <section class="use-cases">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-translate="security_examples_label">Primjena</span>
+                <h2 class="section-title" data-translate="security_examples_title">Primjeri Primjene</h2>
+                <p class="section-subtitle" data-translate="security_examples_subtitle">
+                    Prilagođena rješenja za različite industrije i potrebe
+                </p>
+            </div>
+
+            <div class="use-cases-grid">
+                <div class="use-case-card animate-on-scroll">
+                    <div class="use-case-header">
+                        <i class="fas fa-building"></i>
+                        <h3 data-translate="security_example1_title">Poslovna Zgrada</h3>
+                    </div>
+                    <div class="use-case-content">
+                        <p><strong data-translate="security_example_systems">Implementirani sustavi:</strong></p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <span data-translate="security_example1_item1">IP CCTV videonadzor (50+ kamera)</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="security_example1_item2">Kontrola pristupa s RFID karticama</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="security_example1_item3">Integracija s parkingom i dizalima</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="security_example1_item4">Centralizirani monitoring sustav</span></li>
+                        </ul>
+                        <p class="use-case-result">
+                            <i class="fas fa-trophy"></i>
+                            <strong data-translate="security_example_result">Rezultat:</strong> <span data-translate="security_example1_outcome">Smanjenje incidenata za 85%, potpuna kontrola pristupa</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="use-case-card animate-on-scroll">
+                    <div class="use-case-header">
+                        <i class="fas fa-industry"></i>
+                        <h3 data-translate="security_example2_title">Kemijska Industrija</h3>
+                    </div>
+                    <div class="use-case-content">
+                        <p><strong data-translate="security_example_systems">Implementirani sustavi:</strong></p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <span data-translate="security_example2_item1">Napredni vatrodojavni sustav</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="security_example2_item2">Integracija sa sprinkler sistemom</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="security_example2_item3">Detekcija opasnih plinova</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="security_example2_item4">Automatsko alarmiranje vatrogasne službe</span></li>
+                        </ul>
+                        <p class="use-case-result">
+                            <i class="fas fa-trophy"></i>
+                            <strong data-translate="security_example_result">Rezultat:</strong> <span data-translate="security_example2_outcome">Sukladnost s najvišim sigurnosnim standardima</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="use-case-card animate-on-scroll">
+                    <div class="use-case-header">
+                        <i class="fas fa-shopping-cart"></i>
+                        <h3 data-translate="security_example3_title">Trgovački Lanac</h3>
+                    </div>
+                    <div class="use-case-content">
+                        <p><strong data-translate="security_example_systems">Implementirani sustavi:</strong></p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <span data-translate="security_example3_item1">CCTV s video analitikom (brojanje kupaca)</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="security_example3_item2">Protuprovalni alarmni sustavi</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="security_example3_item3">Integracija s EAS sustavima</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="security_example3_item4">Centralizirani nadzor svih lokacija</span></li>
+                        </ul>
+                        <p class="use-case-result">
+                            <i class="fas fa-trophy"></i>
+                            <strong data-translate="security_example_result">Rezultat:</strong> <span data-translate="security_example3_outcome">Smanjenje krađa za 70%, optimizacija rada osoblja</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content animate-on-scroll">
+                <div class="cta-text">
+                    <h2 data-translate="security_cta_title">Zaštitite Svoju Imovinu Danas</h2>
+                    <p data-translate="security_cta_desc">Kontaktirajte nas za besplatnu procjenu sigurnosti i personaliziranu ponudu</p>
+                </div>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary btn-large">
+                        <span data-translate="security_cta_quote">Zatražite Ponudu</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="tel:+385955000711" class="btn btn-secondary btn-large">
+                        <i class="fas fa-phone"></i>
+                        <span>+385 95 500 0711</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-translate="section_label_contact">Kontakt</span>
+                <h2 class="section-title" data-translate="contact_title">Stupite u Kontakt</h2>
+                <p class="section-subtitle" data-translate="contact_subtitle">
+                    Pošaljite nam upit ili nas kontaktirajte direktno
+                </p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info animate-on-scroll">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4 data-translate="contact_address">Adresa</h4>
+                            <p>Veberova 163<br>51222 Bakar, Hrvatska</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4 data-translate="contact_phone">Telefon</h4>
+                            <p><a href="tel:+385955000711">+385 95 500 0711</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4 data-translate="contact_email">Email</h4>
+                            <p><a href="mailto:info@river-solutions.hr">info@river-solutions.hr</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4 data-translate="contact_hours">Radno Vrijeme</h4>
+                            <p data-translate="contact_hours_value">Pon - Pet: 08:00 - 17:00</p>
+                        </div>
+                    </div>
+
+                    <div class="company-details">
+                        <h4 data-translate="company_details">Podaci o Tvrtki</h4>
+                        <p><strong>OIB:</strong> 77495043579</p>
+                        <p><strong>MB:</strong> 040416184</p>
+                        <p><strong>IBAN:</strong> HR3923900011101129880</p>
+                        <p><strong>VAT:</strong> HR77495043579</p>
+                    </div>
+                </div>
+
+                <form class="contact-form animate-on-scroll" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" data-translate="form_name">Ime i Prezime</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" data-translate="form_email">Email Adresa</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone" data-translate="form_phone">Telefon</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service" data-translate="form_service">Usluga</label>
+                        <select id="service" name="service">
+                            <option value="" data-translate="form_service_select">Odaberite uslugu</option>
+                            <option value="cctv" data-translate="security_service_cctv">CCTV Videonadzor</option>
+                            <option value="alarm" data-translate="security_service_alarm">Protuprovalni Alarmi</option>
+                            <option value="access" data-translate="security_service_access">Kontrola Pristupa</option>
+                            <option value="fire" data-translate="security_service_fire">Vatrodojava</option>
+                            <option value="integration" data-translate="security_service_integration">Integrirano Rješenje</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="message" data-translate="form_message">Poruka</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        <span data-translate="form_submit">Pošalji Upit</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+
+                    <div class="form-status" id="formStatus"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i class="fas fa-water"></i>
+                        <span>River Solutions</span>
+                    </div>
+                    <p data-translate="footer_desc">
+                        Vaš pouzdani partner za pametna rješenja u automatizaciji, sigurnosti i IT infrastrukturi.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4 data-translate="footer_services">Usluge</h4>
+                    <ul>
+                        <li><a href="index.html#services" data-translate="service1_title">Automatizacija</a></li>
+                        <li><a href="zastita.html" data-translate="service2_title">Tehnička Zaštita</a></li>
+                        <li><a href="index.html#services" data-translate="service3_title">IT Mreže</a></li>
+                        <li><a href="index.html#projects" data-translate="nav_projects">Projekti</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 data-translate="footer_company">Tvrtka</h4>
+                    <ul>
+                        <li><a href="index.html#about" data-translate="nav_about">O nama</a></li>
+                        <li><a href="index.html#contact" data-translate="nav_contact">Kontakt</a></li>
+                        <li><a href="#" data-translate="footer_privacy">Privatnost</a></li>
+                        <li><a href="#" data-translate="footer_terms">Uvjeti</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 data-translate="footer_contact">Kontakt</h4>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> Veberova 163, 51222 Bakar</li>
+                        <li><i class="fas fa-envelope"></i> info@river-solutions.hr</li>
+                        <li><i class="fas fa-phone"></i> +385 95 500 0711</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 River Solutions d.o.o. <span data-translate="footer_rights">Sva prava pridržana.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

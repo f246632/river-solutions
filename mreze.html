@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="River Solutions - IT mreže: Projektiranje, strukturno kabliranje, testiranje i sigurnost mrežne infrastrukture">
+    <meta name="keywords" content="IT mreže, strukturno kabliranje, Cat6A, fiber optika, mrežna sigurnost, VLAN, QoS, Wi-Fi 6">
+    <title>IT Mreže | River Solutions d.o.o.</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-water"></i>
+                <span>River Solutions</span>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link" data-translate="nav_home">Početna</a></li>
+                <li><a href="index.html#services" class="nav-link" data-translate="nav_services">Usluge</a></li>
+                <li><a href="index.html#projects" class="nav-link" data-translate="nav_projects">Projekti</a></li>
+                <li><a href="index.html#about" class="nav-link" data-translate="nav_about">O nama</a></li>
+                <li><a href="index.html#contact" class="nav-link" data-translate="nav_contact">Kontakt</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="hr" title="Hrvatski">
+                        <span class="flag">🇭🇷</span>
+                    </button>
+                    <button class="lang-btn" data-lang="en" title="English">
+                        <span class="flag">🇬🇧</span>
+                    </button>
+                    <button class="lang-btn" data-lang="it" title="Italiano">
+                        <span class="flag">🇮🇹</span>
+                    </button>
+                </div>
+
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero service-hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="geometric-pattern"></div>
+        </div>
+
+        <div class="container hero-content">
+            <div class="hero-text animate-fade-in">
+                <div class="breadcrumb">
+                    <a href="index.html" data-translate="nav_home">Početna</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <a href="index.html#services" data-translate="nav_services">Usluge</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span data-translate="mreze_title">IT Mreže</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-accent">IT</span> <span data-translate="mreze_networks">Mreže</span>
+                </h1>
+                <p class="hero-subtitle" data-translate="mreze_hero_subtitle">
+                    Pouzdana IT mrežna infrastruktura temelj je modernog poslovanja. River Solutions specijalizira u projektiranju, izvedbi i testiranju mreža.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <span data-translate="mreze_cta_quote">Zatražite Ponudu</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="tel:+385955000711" class="btn btn-secondary">
+                        <span>+385 95 500 0711</span>
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image animate-slide-in">
+                <div class="floating-card card-1">
+                    <i class="fas fa-network-wired"></i>
+                    <span>LAN/WLAN</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-ethernet"></i>
+                    <span>Cat6A/Fiber</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-shield-halved"></i>
+                    <span data-translate="float_security">Sigurnost</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="service-details">
+        <div class="container">
+            <!-- Section 1: Projektiranje mrežne infrastrukture -->
+            <div class="detail-section animate-on-scroll">
+                <div class="section-content">
+                    <div class="section-icon">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <div class="section-text">
+                        <h2 data-translate="mreze_design_title">Projektiranje Mrežne Infrastrukture</h2>
+                        <p class="lead" data-translate="mreze_design_intro">
+                            Projektiranje mrežne infrastrukture zahtijeva dubinsko razumijevanje poslovnih procesa, postojeće IT okoline i budućih potreba. River Solutions pristupa svakom projektu s fokusom na skalabilnost, redundanciju i sigurnost.
+                        </p>
+                        <ul class="feature-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_design_feat1">Network Design (Logical and Physical)</strong>
+                                    <p data-translate="mreze_design_feat1_desc">Stvaramo logičke i fizičke mrežne topologije koje optimiziraju performanse i pouzdanost vaše mreže</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_design_feat2">Requirements Analysis</strong>
+                                    <p data-translate="mreze_design_feat2_desc">Detaljno analiziramo vaše poslovne zahtjeve, broj korisnika, potreban bandwidth i vrste aplikacija</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_design_feat3">Redundancy Planning</strong>
+                                    <p data-translate="mreze_design_feat3_desc">Implementiramo redundantne puteve i opremu za kontinuitet poslovanja</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_design_feat4">VLAN Segmentation</strong>
+                                    <p data-translate="mreze_design_feat4_desc">Segmentiramo mrežu za povećanu sigurnost i učinkovitost</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_design_feat5">QoS (Quality of Service)</strong>
+                                    <p data-translate="mreze_design_feat5_desc">Prioritiziramo kritični promet za optimalne performanse</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_design_feat6">Security Design</strong>
+                                    <p data-translate="mreze_design_feat6_desc">Ugrađujemo sigurnosne mehanizme na svim razinama mreže</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="section-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-project-diagram"></i>
+                        <p>Network Design</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 2: Strukturno kabliranje -->
+            <div class="detail-section reverse animate-on-scroll">
+                <div class="section-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-ethernet"></i>
+                        <p>Structured Cabling</p>
+                    </div>
+                </div>
+                <div class="section-content">
+                    <div class="section-icon">
+                        <i class="fas fa-cable-car"></i>
+                    </div>
+                    <div class="section-text">
+                        <h2 data-translate="mreze_cabling_title">Strukturno Kabliranje</h2>
+                        <p class="lead" data-translate="mreze_cabling_intro">
+                            Strukturno kabliranje je 'živčani sustav' svake IT mreže. River Solutions koristi vrhunske materijale i slijedi međunarodne standarde (ISO/IEC 11801, EN 50173, TIA-568) kako bi osigurali dugoročnu pouzdanost i fleksibilnost.
+                        </p>
+                        <ul class="feature-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_cabling_feat1">Cat6/6A/7 Copper Cables</strong>
+                                    <p data-translate="mreze_cabling_feat1_desc">Instaliramo bakrene kabele visokih performansi (do 10 Gbps i više)</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_cabling_feat2">Fiber Optic Backbone</strong>
+                                    <p data-translate="mreze_cabling_feat2_desc">Optički backbone za veliki bandwidth i daljinske veze</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_cabling_feat3">Professional Installation</strong>
+                                    <p data-translate="mreze_cabling_feat3_desc">Profesionalna ugradnja s organiziranim patchiranjem i označavanjem</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_cabling_feat4">Certification and Testing</strong>
+                                    <p data-translate="mreze_cabling_feat4_desc">Fluke testiranje i certifikacija prema standardima</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_cabling_feat5">PoE Infrastructure</strong>
+                                    <p data-translate="mreze_cabling_feat5_desc">Power over Ethernet za napajanje Wi-Fi pristupnih točaka, IP kamera i VoIP telefona</p>
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="info-box">
+                            <i class="fas fa-info-circle"></i>
+                            <p><strong data-translate="mreze_cabling_note_label">Napomena:</strong> <span data-translate="mreze_cabling_note">Kvalitetno strukturno kabliranje može trajati 15+ godina i pratiti razvoj tehnologije.</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 3: Oprema i tehnologije -->
+            <div class="detail-section animate-on-scroll">
+                <div class="section-content">
+                    <div class="section-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <div class="section-text">
+                        <h2 data-translate="mreze_equipment_title">Oprema i Tehnologije</h2>
+                        <p class="lead" data-translate="mreze_equipment_intro">
+                            River Solutions surađuje s vodećim proizvođačima mrežne opreme i koristi najnovije tehnologije za maksimalne performanse i sigurnost.
+                        </p>
+
+                        <div class="tech-grid">
+                            <div class="tech-card">
+                                <i class="fas fa-random"></i>
+                                <h4 data-translate="mreze_equip_switches">Switches (Layer 2/3)</h4>
+                                <p data-translate="mreze_equip_switches_desc">Managed i enterprise switchevi s naprednim značajkama</p>
+                                <ul>
+                                    <li data-translate="mreze_equip_switches_feat1">VLAN tagging i routing</li>
+                                    <li data-translate="mreze_equip_switches_feat2">Link aggregation (LACP)</li>
+                                    <li data-translate="mreze_equip_switches_feat3">Spanning Tree Protocol (STP/RSTP)</li>
+                                    <li data-translate="mreze_equip_switches_feat4">PoE+ (do 30W po portu)</li>
+                                </ul>
+                            </div>
+
+                            <div class="tech-card">
+                                <i class="fas fa-route"></i>
+                                <h4 data-translate="mreze_equip_routers">Routers</h4>
+                                <p data-translate="mreze_equip_routers_desc">Enterprise routing za kompleksne topologije</p>
+                                <ul>
+                                    <li data-translate="mreze_equip_routers_feat1">Routing protokoli (OSPF, BGP, EIGRP)</li>
+                                    <li data-translate="mreze_equip_routers_feat2">Multi-WAN i load balancing</li>
+                                    <li data-translate="mreze_equip_routers_feat3">SD-WAN mogućnosti</li>
+                                    <li data-translate="mreze_equip_routers_feat4">Redundant WAN connection</li>
+                                </ul>
+                            </div>
+
+                            <div class="tech-card">
+                                <i class="fas fa-shield-halved"></i>
+                                <h4 data-translate="mreze_equip_firewalls">Firewalls (Next-Gen)</h4>
+                                <p data-translate="mreze_equip_firewalls_desc">Napredna zaštita i filtriranje prometa</p>
+                                <ul>
+                                    <li data-translate="mreze_equip_firewalls_feat1">Stateful inspection</li>
+                                    <li data-translate="mreze_equip_firewalls_feat2">IPS/IDS (Intrusion Prevention/Detection)</li>
+                                    <li data-translate="mreze_equip_firewalls_feat3">Application-level filtering</li>
+                                    <li data-translate="mreze_equip_firewalls_feat4">VPN terminacija (IPsec, SSL)</li>
+                                </ul>
+                            </div>
+
+                            <div class="tech-card">
+                                <i class="fas fa-wifi"></i>
+                                <h4 data-translate="mreze_equip_wifi">Wi-Fi 6/6E Access Points</h4>
+                                <p data-translate="mreze_equip_wifi_desc">Bežične mreže najnovije generacije</p>
+                                <ul>
+                                    <li data-translate="mreze_equip_wifi_feat1">Visoke brzine (do 9.6 Gbps teorijski)</li>
+                                    <li data-translate="mreze_equip_wifi_feat2">Veća gustoća klijenata</li>
+                                    <li data-translate="mreze_equip_wifi_feat3">Smanjena latencija (OFDMA, MU-MIMO)</li>
+                                    <li data-translate="mreze_equip_wifi_feat4">Centralizirani management (controller-based)</li>
+                                </ul>
+                            </div>
+
+                            <div class="tech-card">
+                                <i class="fas fa-chart-line"></i>
+                                <h4 data-translate="mreze_equip_nms">Network Management Systems</h4>
+                                <p data-translate="mreze_equip_nms_desc">Nadzor i upravljanje mrežom u realnom vremenu</p>
+                                <ul>
+                                    <li data-translate="mreze_equip_nms_feat1">SNMP monitoring</li>
+                                    <li data-translate="mreze_equip_nms_feat2">Performance metrics i alerting</li>
+                                    <li data-translate="mreze_equip_nms_feat3">Configuration management</li>
+                                    <li data-translate="mreze_equip_nms_feat4">Topology mapping</li>
+                                </ul>
+                            </div>
+
+                            <div class="tech-card">
+                                <i class="fas fa-hdd"></i>
+                                <h4 data-translate="mreze_equip_storage">NAS/SAN Storage</h4>
+                                <p data-translate="mreze_equip_storage_desc">Mrežno povezana pohrana podataka</p>
+                                <ul>
+                                    <li data-translate="mreze_equip_storage_feat1">Centralizirani file storage</li>
+                                    <li data-translate="mreze_equip_storage_feat2">RAID redundancija</li>
+                                    <li data-translate="mreze_equip_storage_feat3">Backup i replication</li>
+                                    <li data-translate="mreze_equip_storage_feat4">Virtualizacija storage-a</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 4: Testiranje i sigurnost mreže -->
+            <div class="detail-section reverse animate-on-scroll">
+                <div class="section-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-vial"></i>
+                        <p>Network Testing</p>
+                    </div>
+                </div>
+                <div class="section-content">
+                    <div class="section-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <div class="section-text">
+                        <h2 data-translate="mreze_testing_title">Testiranje i Sigurnost Mreže</h2>
+                        <p class="lead" data-translate="mreze_testing_intro">
+                            Nakon instalacije, svaka mreža prolazi kroz rigorozno testiranje kako bi se osiguralo da ispunjava sve tehničke specifikacije i sigurnosne standarde.
+                        </p>
+
+                        <h3><i class="fas fa-vial"></i> <span data-translate="mreze_testing_cert_title">Certification Testing</span></h3>
+                        <ul class="feature-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_testing_cert_feat1">Fluke Network Testers</strong>
+                                    <p data-translate="mreze_testing_cert_feat1_desc">Koristimo Fluke DTX/DSX seriju za profesionalno testiranje i certificiranje bakra i optike</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_testing_cert_feat2">Parametri testiranja</strong>
+                                    <p data-translate="mreze_testing_cert_feat2_desc">Insertion loss, return loss, NEXT, FEXT, propagation delay, bandwidth</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_testing_cert_feat3">Certifikat i dokumentacija</strong>
+                                    <p data-translate="mreze_testing_cert_feat3_desc">Dobivate službeni certifikat s rezultatima svih testiranja i potpunu dokumentaciju mreže</p>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <h3><i class="fas fa-shield-alt"></i> <span data-translate="mreze_security_title">Network Security</span></h3>
+                        <ul class="feature-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_security_feat1">Firewall Rules</strong>
+                                    <p data-translate="mreze_security_feat1_desc">Pažljivo definirane firewall politike za zaštitu od vanjskih prijetnji</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_security_feat2">VPN i Remote Access</strong>
+                                    <p data-translate="mreze_security_feat2_desc">Siguran udaljeni pristup zaposlenicima putem IPsec ili SSL VPN-a</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_security_feat3">Encryption</strong>
+                                    <p data-translate="mreze_security_feat3_desc">Kriptiranje osjetljivih podataka u prijenosu i pri pohranjivanju</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_security_feat4">Network Monitoring</strong>
+                                    <p data-translate="mreze_security_feat4_desc">24/7 nadzor mreže za detekciju anomalija i brzog odgovora na incidente</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong data-translate="mreze_security_feat5">Performance Optimization</strong>
+                                    <p data-translate="mreze_security_feat5_desc">Kontinuirano praćenje performansi i optimizacija</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 5: Prednosti kvalitetne IT infrastrukture -->
+            <div class="benefits-section animate-on-scroll">
+                <div class="section-header">
+                    <h2 data-translate="mreze_benefits_title">Prednosti Kvalitetne IT Infrastrukture</h2>
+                    <p data-translate="mreze_benefits_subtitle">Zašto uložiti u profesionalnu mrežnu infrastrukturu?</p>
+                </div>
+
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-tachometer-alt"></i>
+                        </div>
+                        <h4 data-translate="mreze_benefit1_title">Visoke Performanse</h4>
+                        <p data-translate="mreze_benefit1_desc">Brz prijenos podataka, niska latencija i visoka propusnost za sve aplikacije</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4 data-translate="mreze_benefit2_title">Maksimalna Sigurnost</h4>
+                        <p data-translate="mreze_benefit2_desc">Zaštita podataka, prevencija upada i compliance sa sigurnosnim standardima</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4 data-translate="mreze_benefit3_title">Skalabilnost</h4>
+                        <p data-translate="mreze_benefit3_desc">Lako se prilagođava rastu poslovanja bez potrebe za potpunom zamjenom</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <h4 data-translate="mreze_benefit4_title">Pouzdanost</h4>
+                        <p data-translate="mreze_benefit4_desc">Minimalan downtime zahvaljujući redundantnim komponentama i pravilnom održavanju</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <h4 data-translate="mreze_benefit5_title">Niži TCO</h4>
+                        <p data-translate="mreze_benefit5_desc">Manji troškovi održavanja i manje problema u dugoročnom periodu</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h4 data-translate="mreze_benefit6_title">Stalna Podrška</h4>
+                        <p data-translate="mreze_benefit6_desc">Tehnička podrška i održavanje za kontinuitet poslovanja</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 6: Primjeri primjene -->
+            <div class="examples-section animate-on-scroll">
+                <div class="section-header">
+                    <h2 data-translate="mreze_examples_title">Primjeri Primjene</h2>
+                    <p data-translate="mreze_examples_subtitle">Realni projekti iz naše prakse</p>
+                </div>
+
+                <div class="examples-grid">
+                    <div class="example-card">
+                        <div class="example-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h4 data-translate="mreze_ex1_title">Korporativna Mreža</h4>
+                        <p class="example-desc" data-translate="mreze_ex1_desc">Poslovni objekt na 8 katova s 1000+ mrežnih priključaka</p>
+                        <ul class="example-features">
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex1_feat1">Cat6A strukturno kabliranje</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex1_feat2">Redundant core switchevi (10GbE uplink)</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex1_feat3">VLAN segmentacija (uprava, proizvodnja, gosti)</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex1_feat4">Wi-Fi 6 pristupne točke na svakom katu</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex1_feat5">Dual WAN s automatskim failoverom</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex1_feat6">Centralizirani network monitoring</span></li>
+                        </ul>
+                        <div class="example-result">
+                            <strong data-translate="mreze_ex1_result_label">Rezultat:</strong> <span data-translate="mreze_ex1_result">99.9% uptime, brzina 10 Gbps, zadovoljni korisnici</span>
+                        </div>
+                    </div>
+
+                    <div class="example-card">
+                        <div class="example-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4 data-translate="mreze_ex2_title">Data Center Connectivity</h4>
+                        <p class="example-desc" data-translate="mreze_ex2_desc">Povezivanje data centra s regional office lokacijama</p>
+                        <ul class="example-features">
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex2_feat1">Fiber backbone između lokacija</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex2_feat2">MPLS VPN za sigurnu komunikaciju</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex2_feat3">Redundant routing (OSPF protokol)</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex2_feat4">QoS za prioritizaciju kritičnih aplikacija</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex2_feat5">Firewall i IPS/IDS na edge routerima</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex2_feat6">SAN storage za virtualizaciju</span></li>
+                        </ul>
+                        <div class="example-result">
+                            <strong data-translate="mreze_ex2_result_label">Rezultat:</strong> <span data-translate="mreze_ex2_result">Siguran i brz pristup kritičnim podacima iz svih lokacija</span>
+                        </div>
+                    </div>
+
+                    <div class="example-card">
+                        <div class="example-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <h4 data-translate="mreze_ex3_title">Campus Networks</h4>
+                        <p class="example-desc" data-translate="mreze_ex3_desc">Obrazovni kampus s više zgrada i tisućama korisnika</p>
+                        <ul class="example-features">
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex3_feat1">Fiber inter-building backbone</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex3_feat2">PoE switchevi za IP telefone i kamere</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex3_feat3">Guest i authenticated Wi-Fi</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex3_feat4">RADIUS autentikacija (802.1X)</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex3_feat5">Bandwidth management za kontrolu prometa</span></li>
+                            <li><i class="fas fa-check"></i> <span data-translate="mreze_ex3_feat6">E-learning platforme na lokalnom serveru</span></li>
+                        </ul>
+                        <div class="example-result">
+                            <strong data-translate="mreze_ex3_result_label">Rezultat:</strong> <span data-translate="mreze_ex3_result">Stabilna mreža za nastavu, istraživanje i administraciju</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content animate-on-scroll">
+                <h2 data-translate="mreze_cta_title">Trebate Pouzdanu IT Mrežnu Infrastrukturu?</h2>
+                <p data-translate="mreze_cta_text">River Solutions projektira, instalira i održava IT mreže prema najvišim standardima. Kontaktirajte nas za besplatnu konzultaciju.</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <span data-translate="mreze_cta_quote">Zatražite Ponudu</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="tel:+385955000711" class="btn btn-secondary">
+                        <span data-translate="mreze_cta_phone">Nazovite: +385 95 500 0711</span>
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-translate="nav_contact">Kontakt</span>
+                <h2 class="section-title" data-translate="contact_title">Stupite u Kontakt</h2>
+                <p class="section-subtitle" data-translate="mreze_contact_subtitle">
+                    Pošaljite nam upit ili nas kontaktirajte direktno za IT mreže
+                </p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info animate-on-scroll">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4 data-translate="contact_address">Adresa</h4>
+                            <p>Veberova 163<br>51222 Bakar, Hrvatska</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4 data-translate="contact_phone">Telefon</h4>
+                            <p><a href="tel:+385955000711">+385 95 500 0711</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4 data-translate="contact_email">Email</h4>
+                            <p><a href="mailto:info@river-solutions.hr">info@river-solutions.hr</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4 data-translate="contact_hours">Radno Vrijeme</h4>
+                            <p data-translate="contact_hours_value">Pon - Pet: 08:00 - 17:00</p>
+                        </div>
+                    </div>
+
+                    <div class="company-details">
+                        <h4 data-translate="company_details">Podaci o Tvrtki</h4>
+                        <p><strong>OIB:</strong> 77495043579</p>
+                        <p><strong>MB:</strong> 040416184</p>
+                        <p><strong>IBAN:</strong> HR3923900011101129880</p>
+                        <p><strong>VAT:</strong> HR77495043579</p>
+                    </div>
+                </div>
+
+                <form class="contact-form animate-on-scroll" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" data-translate="form_name">Ime i Prezime</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" data-translate="form_email">Email Adresa</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone" data-translate="form_phone">Telefon</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service" data-translate="mreze_form_service">Vrsta Usluge</label>
+                        <select id="service" name="service">
+                            <option value="" data-translate="form_service_select">Odaberite uslugu</option>
+                            <option value="network-design" data-translate="mreze_form_service1">Dizajn mreže</option>
+                            <option value="structured-cabling" data-translate="mreze_form_service2">Strukturno kabliranje</option>
+                            <option value="network-security" data-translate="mreze_form_service3">Mrežna sigurnost</option>
+                            <option value="testing" data-translate="mreze_form_service4">Testiranje i certifikacija</option>
+                            <option value="support" data-translate="mreze_form_service5">Održavanje i podrška</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="message" data-translate="form_message">Poruka</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        <span data-translate="form_submit">Pošalji Upit</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+
+                    <div class="form-status" id="formStatus"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i class="fas fa-water"></i>
+                        <span>River Solutions</span>
+                    </div>
+                    <p data-translate="footer_desc">
+                        Vaš pouzdani partner za pametna rješenja u automatizaciji, sigurnosti i IT infrastrukturi.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4 data-translate="footer_services">Usluge</h4>
+                    <ul>
+                        <li><a href="index.html#services" data-translate="service1_title">Automatizacija</a></li>
+                        <li><a href="index.html#services" data-translate="service2_title">Tehnička Zaštita</a></li>
+                        <li><a href="mreze.html" data-translate="mreze_title">IT Mreže</a></li>
+                        <li><a href="index.html#projects" data-translate="nav_projects">Projekti</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 data-translate="footer_company">Tvrtka</h4>
+                    <ul>
+                        <li><a href="index.html#about" data-translate="nav_about">O nama</a></li>
+                        <li><a href="index.html#contact" data-translate="nav_contact">Kontakt</a></li>
+                        <li><a href="#" data-translate="footer_privacy">Privatnost</a></li>
+                        <li><a href="#" data-translate="footer_terms">Uvjeti</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 data-translate="footer_contact">Kontakt</h4>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> Veberova 163, 51222 Bakar</li>
+                        <li><i class="fas fa-envelope"></i> info@river-solutions.hr</li>
+                        <li><i class="fas fa-phone"></i> +385 95 500 0711</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 River Solutions d.o.o. <span data-translate="footer_rights">Sva prava pridržana.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

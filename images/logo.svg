@@ -1,0 +1,36 @@
+<svg width="240" height="60" viewBox="0 0 240 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0EA5E9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0EA5E9;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#06B6D4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#14B8A6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- River Wave Icon -->
+  <g transform="translate(5, 10)">
+    <path d="M5 20 Q 10 15, 15 20 T 25 20 Q 30 25, 35 20 T 45 20"
+          stroke="url(#waveGradient)" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M5 28 Q 12 23, 19 28 T 33 28 Q 38 33, 43 28"
+          stroke="url(#waveGradient)" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <path d="M8 35 Q 15 31, 22 35 T 36 35 Q 40 38, 44 35"
+          stroke="url(#waveGradient)" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.5"/>
+
+    <!-- Circular container -->
+    <circle cx="25" cy="25" r="24" stroke="url(#logoGradient)" stroke-width="2" fill="none" opacity="0.3"/>
+  </g>
+
+  <!-- RIVER Text -->
+  <text x="65" y="35" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="url(#logoGradient)">
+    RIVER
+  </text>
+
+  <!-- Solutions Text -->
+  <text x="65" y="50" font-family="Arial, sans-serif" font-size="14" font-weight="300" fill="#64748B" letter-spacing="1">
+    Solutions
+  </text>
+</svg>
